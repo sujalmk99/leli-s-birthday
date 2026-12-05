@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Ishuu 🌻</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="fx"></canvas>
+<div id="petals"></div>
+<button id="music" aria-label="Music on or off">♪</button>
+<audio id="audio" loop preload="none"></audio>
+<nav id="nav"></nav>
+<div id="toast" role="status"></div>
+
+<section id="s1" class="page hero">
+  <div id="heroFlower"></div>
+  <p class="script" id="countdown"></p>
+  <h1 data-c="welcomeTitle"></h1>
+  <p data-c="welcomeSub"></p>
+  <button class="btn" id="open" data-c="openButton"></button>
+</section>
+
+<section id="s2" class="page">
+  <h2 data-c="gardenTitle"></h2>
+  <p class="lead" data-c="sunflowerReason"></p>
+  <div id="garden"></div>
+  <p id="flowerMsg" class="script bubble">Tap a flower 🌼</p>
+</section>
+
+<section id="s3" class="page dusk">
+  <h2 data-c="loveTitle"></h2>
+  <p data-c="loveSub"></p>
+  <svg id="globe" viewBox="0 0 360 250"></svg>
+  <p class="script"><span id="yc"></span> ❤ <span id="hc"></span> · <b id="km"></b> km</p>
+  <div id="env" class="env" tabindex="0" role="button" aria-label="Open the letter">
+    <div class="flap"></div><div class="paper" id="paper1"></div><div class="front"></div>
+  </div>
+  <div id="miss"></div>
+  <h3 class="script big">Until We Meet Again</h3>
+  <p id="meet"></p>
+</section>
+
+<section id="s4" class="page">
+  <h2 data-c="memoriesTitle"></h2>
+  <div id="gallery"></div>
+  <button class="btn" id="slideBtn">▶ Play our slideshow</button>
+  <div id="show" hidden><button id="close" aria-label="Close">×</button><img id="showImg" alt=""><p id="showCap" class="script"></p></div>
+</section>
+
+<section id="s5" class="page">
+  <h2 data-c="celebrateTitle"></h2>
+  <svg id="cake" viewBox="0 0 200 190"></svg>
+  <button class="btn" id="wish">Make a Wish</button>
+  <h3 id="bday" class="script big" data-c="wishMessage"></h3>
+  <div id="bouquet"></div>
+  <div class="row">
+    <button class="btn soft" id="hug">Send a Hug 🤗</button>
+    <button class="btn soft" id="kiss">Send a Kiss 💋</button>
+    <button class="btn soft" id="gift">Open Your Gift 🎁</button>
+  </div>
+  <p class="script">Together for <b id="days"></b> days and counting ❤️</p>
+</section>
+
+<section id="s6" class="page dusk">
+  <h2 data-c="finalTitle"></h2>
+  <div id="env2" class="env" tabindex="0" role="button" aria-label="Open the letter">
+    <div class="flap"></div><div class="paper tall" id="paper2"></div><div class="front"></div>
+  </div>
+  <h3 class="script big" data-c="finalLine"></h3>
+  <p class="script big gold" data-c="signoff"></p>
+  <button class="btn" id="finale">Start the final celebration 🎆</button>
+</section>
+
+<div id="finalScreen" hidden><h2 class="script big" data-c="wishMessage"></h2><button class="btn" id="finalClose">Back to the garden</button></div>
+<div id="overlay" hidden></div>
+<script src="config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
